@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap');
+:root{--leaf:#0f4d34;--mango:#ffb62e;--chilli:#d63d1f;--mint:#eef7ee;--ink:#14261c}
+*{box-sizing:border-box}body{margin:0;background:var(--mint);color:var(--ink);font:17px/1.6 Figtree,"Segoe UI",sans-serif}
+h1,h2,h3,.logo,.price{font-family:"Bricolage Grotesque","Segoe UI",sans-serif;line-height:1.1}
+h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:.3em 0}h2{font-size:1.9rem;margin:2.5em 0 .8em}
+a{color:var(--leaf)}
+header{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;align-items:center;padding:.8rem 5vw;background:var(--leaf)}
+nav{display:flex;flex-wrap:wrap;gap:1.3rem}header a{color:#fff;text-decoration:none;font-weight:600}.logo{font-size:1.6rem}header .logo{color:var(--mango)}
+main{max-width:1140px;margin:auto;padding:1.5rem 5vw 4rem;min-height:75vh}
+footer{display:flex;flex-wrap:wrap;gap:1.5rem;padding:2.5rem 5vw;background:var(--ink);color:#fff}footer a{color:var(--mango)}
+.hero{display:flex;flex-wrap:wrap;gap:2rem;align-items:center;background:var(--mango);border-radius:2rem;padding:clamp(1.5rem,5vw,4rem)}
+.hero>div{flex:1 1 320px}.hero h1{max-width:13ch}
+.ticket{flex:0 1 300px;background:#fff;color:var(--ink);text-decoration:none;padding:1rem;border-radius:1.2rem;transform:rotate(3deg);box-shadow:10px 12px 0 var(--leaf);transition:transform .25s}.ticket:hover{transform:none}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem}.cats a{display:grid;justify-items:center;padding:1rem;border-radius:999px;background:#fff;text-decoration:none;font-weight:600}.cats a:hover{background:var(--mango)}.cats span{font-size:2.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.3rem}
+.card{background:#fff;border-radius:1.2rem;padding:1rem;margin-bottom:.5rem;transition:transform .2s,box-shadow .2s}a.card{text-decoration:none;color:inherit}a.card:hover{transform:translateY(-5px);box-shadow:0 12px 24px #0f4d3426}
+.card img,.ticket img,.ph{width:100%;height:160px;object-fit:cover;border-radius:.8rem;background:#d8efd5;display:grid;place-items:center;font-size:4rem}
+.price{color:var(--chilli);font-weight:800;font-size:1.5rem}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;padding:0;list-style-position:inside}.steps li{background:var(--leaf);color:#fff;border-radius:1.2rem;padding:1.5rem}
+input,select,textarea{font:inherit;padding:.75rem 1rem;border-radius:.8rem;border:2px solid #b9d3bd;background:#fff}
+button,.btn{font:600 1rem Figtree,"Segoe UI",sans-serif;padding:.8rem 1.4rem;border:2px solid var(--leaf);border-radius:999px;background:var(--leaf);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}.btn.alt{background:none;color:var(--leaf)}
+form{display:grid;gap:.9rem;max-width:480px}form.row{display:flex;flex-wrap:wrap;max-width:none;margin-bottom:1.5rem}label{display:grid;font-weight:600}
+#auth,#prof,#lf{background:#fff;padding:1.5rem;border-radius:1.2rem}
+#msg{position:fixed;bottom:1rem;left:1rem;right:1rem;background:var(--ink);color:#fff;padding:.9rem;border-radius:.8rem}
+:focus-visible{outline:3px solid var(--chilli)}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.hero{background:radial-gradient(circle at 78% 50%,#1c7a50,#082c1e 65%);color:#fff;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.hero h1{color:#fff;max-width:12ch}.hero a{color:var(--mango)}.hero .btn{background:var(--mango);border-color:var(--mango);color:var(--ink)}
+button.alt{background:none;border-color:var(--mango);color:var(--mango)}
+.loop{position:relative;width:min(360px,100%);aspect-ratio:1;justify-self:center;display:grid;place-items:center}
+.ring{position:absolute;inset:9%;border:3px dashed var(--mango);border-radius:50%;animation:spin 24s linear infinite}
+.ring span{position:absolute;width:68px;height:68px;margin:-34px;display:grid;place-items:center;font-size:2.2rem;background:#fff;border-radius:50%;animation:spin 24s linear infinite reverse}
+.ring span:nth-child(1){left:50%;top:0}.ring span:nth-child(2){left:100%;top:50%}.ring span:nth-child(3){left:50%;top:100%}.ring span:nth-child(4){left:0;top:50%}
+.hero a.core{position:relative;width:54%;aspect-ratio:1;border-radius:50%;background:#fff;color:var(--ink);text-decoration:none;text-align:center;display:grid;align-content:center;justify-items:center;padding:1rem}
+@keyframes spin{to{transform:rotate(360deg)}}
+.card{position:relative}.timer{position:absolute;top:1.6rem;left:1.6rem;background:var(--ink);color:var(--mango);padding:.1rem .7rem;border-radius:999px;font-size:.85rem;font-weight:600}
+.stub{display:flex;justify-content:space-between;align-items:center;border-top:2px dashed #b9d3bd;margin-top:.8rem;padding-top:.5rem}
+@media(prefers-reduced-motion:reduce){.ring,.ring span{animation:none}}
